@@ -29,7 +29,7 @@ with st.sidebar:
     st.caption(utils.APP_TAGLINE)
     st.divider()
     if "nav" not in st.session_state:
-        st.session_state.nav = "🔬 Predict"
+        st.session_state.nav = "🏠 Home"
     page = st.radio("Navigate", ["🏠 Home", "🔬 Predict", "ℹ️ About"], key="nav")
     st.divider()
     ckpt_path = st.text_input("Model checkpoint (.pth)", "models/best_multimodal_EB0_model.pth")
