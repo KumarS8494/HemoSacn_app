@@ -1,0 +1,8 @@
+streamlit>=1.33
+torch>=2.0
+torchvision>=0.15
+opencv-python-headless>=4.8
+pillow>=9.5
+numpy>=1.24
+pandas>=2.0
+plotly>=5.18
